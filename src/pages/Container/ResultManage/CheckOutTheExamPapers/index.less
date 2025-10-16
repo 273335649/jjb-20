@@ -1,0 +1,113 @@
+.CheckOutTheExamPapers-box{
+  .font-size-bl{
+    font-size: 16px;
+    color: #222222;
+    font-weight: bold;
+  }
+  .CheckOutTheExamPapers{
+    padding-bottom: 16px;
+    .title-box{
+      border-radius: 6px;
+      border: 1px solid #EDEDED;
+      .examPaper-name{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #F3F8FC;
+        padding: 16px;
+      }
+      .examinee--info{
+        padding: 16px;
+        border-top: 1px solid #EDEDED;
+        display: flex;
+        gap: 40px;
+        &--scores{
+          text-decoration: line-through;
+          text-decoration-color: #fa3b3b;
+        }
+      }
+    }
+  }
+  .examPaper-item{
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 6px;
+    border: 1px solid #EDEDED;
+    padding: 16px;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+    &--title{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 16px;
+      color: #222222;
+      border-bottom: 1px solid #EDEDED;
+      padding-bottom: 16px;
+    }
+    &--subject{
+      padding-top: 16px;
+      &--title{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        &--msg{
+          display: flex;
+          align-items: center;
+        }
+      }
+      &--option{
+        padding: 13px 0;
+        cursor:pointer;
+
+        user-select: none; /* 禁止选择文本 */
+        -webkit-user-select: none; /* Chrome/Safari/Opera */
+        -moz-user-select: none; /* Firefox */
+        -ms-user-select: none; /* IE/Edge */
+        .flex{
+          display: flex;
+        }
+        &--radio{
+          width: 18px;
+          height: 18px;
+          border: 1px solid #206EFF;
+          border-radius: 50%;
+          display: flex;
+          align-items: center; /* 垂直居中 */
+          justify-content: center; /* 水平居中，可选 */
+          margin-right: 18px;
+          &:after{
+            content: ' ';
+            width: 12px;
+            height: 12px;
+            background: #206EFF;
+            border-radius: 50%;
+          }
+        }
+        &--yuan{
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          border: 1px solid #C9C9C9;
+          margin-right: 18px;
+        }
+        .vertical-text-top{
+          img{
+            vertical-align: text-top;
+          }
+        }
+        .verify-answer{
+          padding: 16px;
+          box-sizing: border-box;
+          height: 40px;
+          background: #F7F7F7;
+          border-radius: 6px;
+          margin-top: 16px;
+          display: flex;
+          align-items: center;
+          gap: 16px;
+        }
+      }
+    }
+  }
+}

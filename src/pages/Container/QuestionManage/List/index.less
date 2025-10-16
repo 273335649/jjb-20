@@ -1,0 +1,59 @@
+.exam-plan-container {
+  display: flex;
+  height: 100%;
+  gap: 16px;
+  .test-paper-select-container {
+    height: 100%;
+    padding: 16px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+    .test-paper-card-items {
+      flex: 1;
+      overflow: hidden;
+      .test-paper-card-items-container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        overflow-y: auto;
+      }
+    }
+    .all-action-btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .left {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+        div {
+          color: #777;
+        }
+      }
+    }
+  }
+  .tree-node-container {
+    flex-shrink: 0;
+    width: 300px;
+    height: 100%;
+    overflow-y: auto;
+    border: 1px solid #DCDCDC;
+    padding: 16px;
+    border-radius: 8px;
+  }
+  .exam-plan-table-container {
+    width: 100%;
+    min-width: 1000px;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    .table-container-content {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+  }
+}

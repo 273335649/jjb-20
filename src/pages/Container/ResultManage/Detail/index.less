@@ -1,0 +1,50 @@
+.result-manage-detail{
+  height: 100%;
+  overflow: auto;
+  .result-manage-detail-content{
+  }
+  .student-info{
+    display: flex;
+    gap: 12px;
+  }
+  .student-info-inchPhoto{
+    width: 120px;
+    display: flex;
+    position: relative;
+    .part-1{
+      width: 30px;
+      text-align: center;
+      writing-mode: vertical-lr;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      line-height: 29px;
+    }
+    .part-2
+    {
+      width: 90px;
+    }
+    .cheat-style{
+      position: absolute;
+      top: 0px; /* 调整三角形的位置 */
+      right: 14px; /* 调整三角形的位置 */
+      color: #FFFFFF;
+      width: 0;
+      height: 0;
+      border-top: 15px solid rgba(255, 14, 16);  /* 上边框透明 */
+      border-left: 15px solid transparent; /* 左边框透明 */
+      border-bottom: 15px solid transparent; /* 下边框黑色 */
+      border-right: 15px solid rgba(255, 14, 16); /* 右边框黑色 */
+      font-size: 8px;
+      white-space: nowrap;
+      display: flex;
+      align-items: flex-end;
+    }
+  }
+}
+
+.result-manage-detail-container{
+  overflow: auto;
+  height: 100%;
+  .margin-bottom{
+    margin-bottom: 16px;
+  }
+}

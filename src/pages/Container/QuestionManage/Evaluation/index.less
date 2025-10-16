@@ -1,0 +1,303 @@
+.evaluationContainer-Box(){
+  background: white;
+  text-align: center;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+.evaluation-container{
+  height: 95%;
+}
+.micro-temp-tabs-content-holder{
+  overflow: auto;
+}
+
+.evaluation-container-content{
+  width: 98%;
+  height: 100%;
+  margin: auto;
+  padding: 16px;
+  .micro-temp-tabs{
+    height: 100%;
+  }
+  .container-hader{
+    left: 10%;
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &-left{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .time-container{
+      .evaluationContainer-Box();
+
+      .endStuBnt{
+        padding-top:10px;
+        padding-bottom:10px
+      }
+      &-title{
+        font-size: 18px;
+        color: #222222;
+        font-weight: 600;
+        line-height: 56px;
+      }
+      &-itemMsg{
+        font-weight: 400;
+        font-size: 14px;
+        color: #222222;
+        line-height: 56px;
+      }
+      &-itme{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #FF4547;
+        span{
+          margin: 0 8px;
+          padding:0 6px;
+          display: inline-table;
+          width: 50px;
+          height: 26px;
+          background: #FFE7E7;
+          border-radius: 4px;
+          line-height: 26px;
+          font-weight: 500;
+          font-size: 26px;
+          text-align: center;
+        }
+      }
+    }
+    .students-container{
+      .evaluationContainer-Box();
+      padding: 20px 0;
+      &-box{
+        background: #F2F7FF;
+        border-radius: 10px;
+        border: 1px solid #D7E6FF;
+        width: 90%;
+        margin: auto;
+        padding: 20px 0;
+        text-align: start;
+        .userName{
+          font-weight: 600;
+          font-size: 16px;
+          color: #222222;
+        }
+        .code-uuid{
+          font-family: PingFangSC, PingFang SC;
+          font-weight: 400;
+          font-size: 14px;
+          color: #333333;
+          white-space: nowrap;
+          padding-top: 6px;
+          p{
+            display: contents;
+          }
+        }
+      }
+    }
+    .notice-container{
+      .evaluationContainer-Box();
+      flex: 1;
+      margin-bottom: 0;
+      text-align: left;
+      overflow: hidden;
+      &-hader{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 56px;
+        border-bottom: 1px solid #EDEDED;
+        padding: 0 10px;
+      }
+      &-title{
+        font-size: 18px;
+        color: #222222;
+        line-height: 25px;
+        font-weight: 600;
+      }
+      &-detail{
+        color: #0D87FF;
+        cursor: pointer;
+      }
+      &-msg{
+        font-family: PingFangSC, PingFang SC;
+        font-weight: 400;
+        font-size: 14px;
+        color: #333333;
+
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        padding: 10px;
+      }
+    }
+  }
+  &-right{
+    height: 100%;
+    margin-left: 10px;
+    .container-right-hader{
+      .evaluationContainer-Box();
+      height: 64px;
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      font-size: 16px;
+      color: #333333;
+      padding: 0 15px;
+      span:nth-child(1){
+        color: #FA3B3B;
+      }
+      span:nth-child(2){
+        color: #08CA7D;
+      }
+    }
+    .container-right-score{
+      width: 100%;
+      height: calc(100% - 74px);
+      background: white;
+      border-radius: 10px;
+      padding:  15px;
+      display: flex;
+      &-leftlist{
+        height: 100%;
+        overflow: auto;
+
+      }
+      &-content{
+        width: 100%;
+        border-radius: 6px;
+
+        &-item{
+          display: flex;
+          justify-content: space-between;
+          margin: 15px;
+          padding-bottom: 10px;
+          align-items: center;
+          border-bottom: 1px solid #EAEAEA;
+          .title{
+            font-family: PingFangSC, PingFang SC;
+            font-weight: 600;
+            font-size: 16px;
+            color: #333333;
+            line-height: 40px;
+          }
+          p{
+            font-family: PingFangSC, PingFang SC;
+            font-weight: 400;
+            font-size: 16px;
+            color: #333333;
+          }
+
+        }
+        .score-update{
+          width: 200px;
+          height: 80px;
+          border-radius: 8px;
+          border: 1px solid #979797;
+          &-inputemsg{
+            background: #F4F4F4;
+            border: 1px solid #EAEAEA;
+            border-radius:8px 8px 0 0;
+            width: 99%;
+            height: 30px;
+            line-height: 30px;
+            div{
+              width: 50%;
+              text-align: center;
+            }
+          }
+          &-input{
+            height: calc(100% - 30px);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-weight: 500;
+            font-size:24px;
+            div{
+              width: 50%;
+              text-align: center;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            }
+          }
+          .boder-right{
+            border-right: 1px solid #EAEAEA;
+          }
+        }
+      }
+      &-topic{
+        width: 134px;
+        height: 46px;
+        line-height: 46px;
+        font-family: PingFangSC, PingFang SC;
+        font-weight: 400;
+        font-size: 14px;
+        color: #3A3A3A;
+        overflow: hidden;
+        cursor: pointer;
+        padding-left: 10px;
+      }
+      &-choose{
+        background: #E4F2FF;
+        border-radius: 4px;
+        font-weight: 500;
+        font-size: 14px;
+        color: #0D87FF;
+      }
+    }
+  }
+
+  @media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .container-hader{
+      height: 50px;
+    }
+    .time-container-itemMsg{
+      line-height: 36px;
+    }
+    .time-container-title{
+      line-height: 54px;
+    }
+    .students-container-box, .students-container{
+      padding: 10px 0;
+    }
+    .code-uuid{
+      font-size: 12px !important;
+      line-height: 12px;
+      padding-top: 6px;
+      p{
+        display: block!important;
+      }
+    }
+    .time-container-itme{
+      span{
+        width: 40px;
+        height: 20px;
+        font-size: 20px;
+      }
+    }
+    .endStuBnt{
+      padding-top:0 !important;
+      padding-bottom:0 !important;
+    }
+    .notice-container-msg{
+      display: -webkit-box;
+      -webkit-line-clamp: 10; /* 显示的行数 */
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      padding: 10px;
+
+    }
+    .notice-container-hader{
+      height: 40px;
+    }
+  }
+}
+
